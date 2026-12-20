@@ -1,17 +1,9 @@
 # Browser Arcade
 
-A responsive, static browser arcade. Games run locally in the browser with no installs, accounts, or backend.
+A responsive, touch-friendly browser arcade. Games run locally in the browser with no installs, accounts, or backend.
 
-## Publish
+Play: https://renner-prox.github.io/browser-arcade/
 
-GitHub Pages serves this site from `main` / root.
+The expanded catalog includes 30+ games: Snake, 2048, Tic-Tac-Toe, Reaction Time, Memory Match, Breakout, Number Guess, Rock Paper Scissors, Word Scramble, Math Sprint, Simon Says, Lights Out, Minefield, Connect Four, Sliding Tiles, Whack-a-Dot, Typing Dash, Odd One Out, Code Breaker, Take Away, Color Match, Higher or Lower, Mini Sudoku, Maze Runner, Reaction Grid, Target Tap, Sequence Master, Pattern Recall, Dot Connect, and Word Search.
 
-## Games
-- Snake — swipe the board or use the on-screen directional pad.
-- 2048 — swipe or tap directional controls.
-- Tic-Tac-Toe
-- Reaction Time
-- Memory Match — six pairs with reliable match/mismatch handling.
-- Breakout — drag your finger across the game to move the paddle.
-
-Favorites are saved locally in the browser.
+Features: search, category filters, favorites saved locally, touch-friendly controls, and keyboard support where appropriate. GitHub Pages serves the site from `main` / root.
