@@ -2,16 +2,16 @@
 
 A responsive, static browser arcade. Games run locally in the browser with no installs, accounts, or backend.
 
-## Play
+## Publish
 
-Enable GitHub Pages in **Settings → Pages** and choose **Deploy from a branch → main → / (root)**. The site will be published at `https://renner-prox.github.io/browser-arcade/`.
+GitHub Pages serves this site from `main` / root.
 
 ## Games
-- Snake
-- 2048
+- Snake — swipe the board or use the on-screen directional pad.
+- 2048 — swipe or tap directional controls.
 - Tic-Tac-Toe
 - Reaction Time
-- Memory Match
-- Breakout
+- Memory Match — six pairs with reliable match/mismatch handling.
+- Breakout — drag your finger across the game to move the paddle.
 
-Favorites are saved in the browser using local storage.
+Favorites are saved locally in the browser.
